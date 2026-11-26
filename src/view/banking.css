@@ -1,0 +1,152 @@
+
+/* Main application background */
+.root {
+    -fx-background-color: #edf2f7;
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 14px;
+}
+
+/* Dashboard title */
+.label.dashboard-title {
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #142e46;
+}
+
+
+/* Sidebar */
+.sidebar {
+    -fx-background-color: #142e46;
+    -fx-padding: 25px 15px;
+    -fx-pref-width: 220px;
+    -fx-spacing: 15px;
+}
+
+/* Sidebar buttons */
+.sidebar .button {
+    -fx-background-color: #24465e;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-background-radius: 8px;
+    -fx-padding: 12px;
+    -fx-cursor: hand;
+}
+
+/* Button hover effect */
+.sidebar .button:hover {
+    -fx-background-color: #37698e;
+}
+
+/* Logout button */
+.sidebar .logout-button {
+    -fx-background-color: #b33939;
+    -fx-text-fill: white;
+}
+
+.sidebar .logout-button:hover {
+    -fx-background-color: #922b21;
+}
+
+/* Main content */
+.content {
+    -fx-padding: 30px;
+    -fx-spacing: 18px;
+}
+
+/* Labels */
+.label {
+    -fx-text-fill: #24465e;
+    -fx-font-size: 14px;
+}
+
+/* Account selection */
+.combo-box {
+    -fx-background-color: white;
+    -fx-border-color: #cbd5e1;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+    -fx-pref-width: 280px;
+    -fx-padding: 5px;
+}
+
+.combo-box:disabled {
+    -fx-opacity: 1;
+}
+
+/* Account information */
+.text-area {
+    -fx-font-size: 15px;
+    -fx-border-color: #cbd5e1;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+}
+
+.text-area .content {
+    -fx-background-color: white;
+    -fx-padding: 15px;
+}
+
+/* Input fields */
+.text-field, .password-field {
+    -fx-background-color: white;
+    -fx-border-color: #cbd5e1;
+    -fx-border-radius: 6px;
+    -fx-padding: 10px;
+}
+
+.combo-box:disabled .list-cell {
+    -fx-text-fill: #142e46;
+    -fx-opacity: 1;
+}
+
+.combo-box:disabled .list-cell:disabled {
+    -fx-opacity: 1;
+}
+
+/* Login and registration forms */
+.auth-form {
+    -fx-background-color: white;
+    -fx-background-radius: 15px;
+    -fx-padding: 30px;
+    -fx-spacing: 12px;
+    -fx-effect: dropshadow(gaussian, #cbd5e1, 15, 0, 0, 4);
+}
+
+/* Main heading */
+.label.auth-title {
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #142e46;
+}
+
+/* Form heading */
+.label.form-title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+/* Primary button */
+.primary-button {
+    -fx-background-color: #24465e;
+    -fx-text-fill: white;
+    -fx-background-radius: 8px;
+    -fx-padding: 12px;
+    -fx-cursor: hand;
+}
+
+.primary-button:hover {
+    -fx-background-color: #37698e;
+}
+
+/* Secondary button */
+.secondary-button {
+    -fx-background-color: #e2e8f0;
+    -fx-text-fill: #24465e;
+    -fx-background-radius: 8px;
+    -fx-padding: 12px;
+    -fx-cursor: hand;
+}
+
+.secondary-button:hover {
+    -fx-background-color: #cbd5e1;
+}

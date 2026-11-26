@@ -1,0 +1,20 @@
+# Compiled Java files
+bin/
+*.class
+
+# Local VS Code configuration
+.vscode/
+
+# Local database files
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Temporary files
+*.log
+*.tmp
+
+# Windows files
+Thumbs.db
+Desktop.ini
